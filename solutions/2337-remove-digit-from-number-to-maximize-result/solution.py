@@ -1,0 +1,12 @@
+class Solution:
+    def removeDigit(self, number, digit):
+        best = ""
+        
+        for i in range(len(number)):
+            if number[i] == digit:
+                candidate = number[:i] + number[i + 1:]
+                if candidate > best:
+                    best = candidate
+        
+        return best
+        
