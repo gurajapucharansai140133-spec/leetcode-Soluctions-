@@ -1,0 +1,11 @@
+class Solution:
+    def minimumCost(self, cost):
+        cost.sort(reverse=True)
+        
+        total = 0
+        for i, c in enumerate(cost):
+            if (i + 1) % 3 != 0:
+                total += c
+        
+        return total
+        
